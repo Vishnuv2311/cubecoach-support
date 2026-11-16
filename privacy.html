@@ -30,9 +30,9 @@
 
   <section>
     <h2>What is collected</h2>
-    <p>Apart from the ads, nothing. There is no sign-up, no account, no email
-    address, and no analytics or crash-reporting service, and the app has no
-    server of its own to send anything to.</p>
+    <p>Apart from the ads and the purchase, nothing. There is no sign-up, no
+    account, no email address, and no analytics or crash-reporting service,
+    and the app has no server of its own to send anything to.</p>
     <p>The ads come from Google AdMob, through Google's Mobile Ads SDK, which
     is built into the app, and that SDK sends information from your device
     to Google. Google publishes what it
@@ -55,6 +55,12 @@
     services do not give your advertising ID out either. Google's lists also
     include other device identifiers, such as Android's app set ID, and the
     SDK may still send those.</p>
+    <p>On Android, the Remove ads purchase goes through Google Play's billing
+    library, which is built into the app. Whenever the app asks Google Play
+    whether you own Remove ads, which it does each time it starts, that
+    library sends Google a log of how its requests went: whether they
+    succeeded or failed, and any trouble reaching Google Play. Google says it
+    uses these logs to improve the library and to help with errors.</p>
     <p>The app does not ask for an ad until you have finished a first stage.
     Once it knows you own Remove ads, it asks for none for as long as you
     own it.</p>
