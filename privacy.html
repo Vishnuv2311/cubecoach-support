@@ -11,22 +11,52 @@
   <header>
     <p class="eyebrow">Cube Coach</p>
     <h1>Privacy policy</h1>
-    <p class="muted">Last updated: 5 September 2026</p>
+    <p class="muted">Last updated: 16 November 2026</p>
   </header>
 
   <div class="callout">
-    <p><strong>Cube Coach collects no data about you.</strong> It has no
-    account system, no analytics, no advertising, and no third-party SDKs. It
-    makes no network requests, so nothing you do in the app leaves your
-    device.</p>
+    <p><strong>In short</strong></p>
+    <ul style="margin: 8px 0 0; padding-left: 1.2em;">
+      <li>Free, with ads. One small purchase removes them for good.</li>
+      <li>Never an ad during a lesson or a scan.</li>
+      <li>Ads are not personalized. The app does not use your advertising ID
+      and never asks to track you.</li>
+      <li>No account, no sign-up, no email address.</li>
+      <li>Lessons and scanning work offline. Only ads and the purchase need a
+      connection.</li>
+      <li>The camera is used only to read the colors on your cube.</li>
+    </ul>
   </div>
 
   <section>
     <h2>What is collected</h2>
-    <p>Nothing. Cube Coach does not collect, store, transmit, sell, or share
-    any personal information. There is no sign-up, no account, no email
-    address, no advertising identifier, and no analytics or crash-reporting
-    service.</p>
+    <p>Apart from the ads, nothing. There is no sign-up, no account, no email
+    address, and no analytics or crash-reporting service, and the app has no
+    server of its own to send anything to.</p>
+    <p>The ads come from Google AdMob, through Google's Mobile Ads SDK, which
+    is built into the app, and that SDK sends information from your device
+    to Google. Google publishes what it
+    collects: in short, your device's IP address, which may be used to
+    estimate its general location; how the app is used, such as app launches
+    and taps; diagnostic information about how the app and the SDK perform;
+    and device identifiers. Google's purposes include advertising, analytics
+    and fraud prevention. The full lists are Google's own:
+    <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">what
+    the SDK collects on Android</a> and
+    <a href="https://developers.google.com/admob/ios/privacy/data-disclosure" rel="noopener">on
+    iPhone</a>. Google explains how it uses this information in
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How
+    Google uses information from sites or apps that use our services</a>.</p>
+    <p>The app limits what the SDK may use. Ads are not personalized. On
+    Android, the app removes the advertising-ID permissions the SDK would
+    otherwise add, which is how Google says an app can prevent the collection
+    of the advertising ID. On iPhone, the app never asks to track you and
+    never asks for the advertising identifier. Google's lists also include
+    other device identifiers, such as Android's app set ID, and the SDK may
+    still send those.</p>
+    <p>The app does not ask for an ad until you have finished a first stage.
+    Once it knows you own Remove ads, it asks for none, in that session or
+    any later one.</p>
   </section>
 
   <section>
@@ -45,54 +75,91 @@
 
   <section>
     <h2>What is stored on your device</h2>
-    <p>One thing: your progress through the seven solving stages, and the state
-    of the cube you are working on. It is written to the app's own private
-    storage area, which no other app can read.</p>
+    <p>Your progress through the seven solving stages, the state of the cube
+    you are working on, and your settings. For the ads, also one small note:
+    whether you own Remove ads (the store's last answer, kept for when the
+    store cannot be reached), how many stages you have finished, and when the
+    last ad between stages was shown. All of it is written to the app's own
+    private storage area, which no other app can read.</p>
     <p>It is never uploaded, never backed up to a server, and never
     synchronised between devices. Uninstalling the app, or clearing its
     storage, deletes it permanently. There is no copy anywhere else, and no
     account from which it could be restored.</p>
+    <p>The Remove ads purchase itself is not lost that way. It belongs to your
+    App Store or Google Play account, and the app asks the store again;
+    <em>Restore purchase</em> in Settings asks on demand.</p>
+    <p>Google's consent tool remembers your choice on the device, and Google's
+    ad SDK may keep data of its own there too.</p>
   </section>
 
   <section>
     <h2>Network access</h2>
-    <p>Cube Coach makes no network requests of any kind. On Android, the
-    released app does not even declare the <code>INTERNET</code> permission, so
-    it is not technically capable of sending data anywhere. The only
-    permissions the released Android app declares are <code>CAMERA</code> and
-    <code>ACCESS_NETWORK_STATE</code>, the latter being a normal permission
-    included by the app framework, never requested from you, and unused.</p>
+    <p>Lessons and scanning work offline. Only ads and the purchase need a
+    connection: the app goes online for the ads, including Google's consent
+    tool, and to ask the App Store or Google Play about Remove ads. With no
+    connection, no ad is shown, and the Remove ads screen says the store
+    cannot be reached.</p>
+    <p>Besides <code>CAMERA</code>, the released Android app declares
+    <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> for the ads and
+    the store, <code>com.android.vending.BILLING</code> for the purchase, and
+    <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code> for background
+    work inside Google's ad SDK. None of these is ever requested from you. The
+    four permissions Google's ad SDK would add for the advertising ID and
+    Android's ad services (<code>AD_ID</code>,
+    <code>ACCESS_ADSERVICES_AD_ID</code>,
+    <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and
+    <code>ACCESS_ADSERVICES_TOPICS</code>) are removed.</p>
   </section>
 
   <section>
     <h2>Third parties</h2>
-    <p>There are none. No advertising networks, no analytics providers, no
-    crash reporters, no social media SDKs, no payment processors. Because
-    nothing is collected, there is nothing that could be disclosed to anyone —
-    including in response to a legal request.</p>
+    <p>One: Google, through AdMob, which provides the ads. There are no other
+    advertising networks, no analytics providers, no crash reporters, and no
+    social media SDKs.</p>
+    <p>The Remove ads purchase is handled by the App Store or Google Play,
+    whichever you installed from, under its own terms and privacy policy.
+    Payment happens in the store, and the app never sees your payment
+    details. All the app keeps is the note on your device of whether you own
+    Remove ads.</p>
+    <p>Cube Coach has no server, so the app sends the developer nothing about
+    you that could be disclosed to anyone, including in response to a legal
+    request.</p>
   </section>
 
   <section>
     <h2>Children</h2>
-    <p>Cube Coach is suitable for children. Because it collects no data at all,
-    it collects no data from children either. It contains no advertising, no
-    external links inside the app, no chat, and nothing to purchase.</p>
+    <p>Cube Coach is suitable for children, and children use it, so every
+    user, whatever their age, gets the same ad settings. Every ad request
+    asks Google for child treatment and for the lowest content rating, G. Ads
+    are never personalized, the app does not use the advertising ID, and it
+    never asks to track you.</p>
+    <p>The app has no chat. There is one thing to buy, Remove ads, and the
+    App Store or Google Play handles the purchase, including any approval it
+    needs.</p>
   </section>
 
   <section>
     <h2>Your rights</h2>
     <p>Rights such as access, correction, deletion, and portability apply to
-    personal data held about you. No such data exists. The only data the app
-    produces is your solving progress, which is already entirely under your
-    control on your own device, and which you can delete at any time by
-    clearing the app's storage or uninstalling it.</p>
+    personal data held about you. The app sends the developer none: what it
+    keeps is on your own device, entirely under your control, and you can
+    delete it at any time by clearing the app's storage or uninstalling
+    it.</p>
+    <p>For what Google's ad SDK collects, Google explains your choices in
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How
+    Google uses information from sites or apps that use our services</a>. In
+    the European Economic Area, the UK and Switzerland, Google's consent tool
+    asks for your choice before any ad is requested. It appears after you
+    finish a first stage, never when you first open the app. Where the tool
+    requires a way to change that choice later, Settings shows <em>Ad privacy
+    choices</em>.</p>
   </section>
 
   <section>
     <h2>Changes to this policy</h2>
-    <p>If a future version of the app collects anything, this policy will be
-    updated before that version is released, and the date at the top will
-    change.</p>
+    <p>If a future version of the app changes what is collected or who
+    receives it, this policy will be updated before that version is released,
+    and the date at the top will change.</p>
   </section>
 
   <section>
