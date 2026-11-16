@@ -38,8 +38,9 @@
     to Google. Google publishes what it
     collects: in short, your device's IP address, which may be used to
     estimate its general location; how the app is used, such as app launches
-    and taps; diagnostic information about how the app and the SDK perform;
-    and device identifiers. Google's purposes include advertising, analytics
+    and taps; advertising data, such as ads you have seen; diagnostic
+    information about how the app and the SDK perform; and device
+    identifiers. Google's purposes include advertising, analytics
     and fraud prevention. The full lists are Google's own:
     <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">what
     the SDK collects on Android</a> and
@@ -47,13 +48,13 @@
     iPhone</a>. Google explains how it uses this information in
     <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How
     Google uses information from sites or apps that use our services</a>.</p>
-    <p>The app limits what the SDK may use. Ads are not personalised. On
-    Android, the app removes the advertising-ID permissions the SDK would
-    otherwise add, which is how Google says an app can prevent the collection
-    of the advertising ID. On iPhone, the app never asks to track you and
-    never asks for the advertising identifier. Google's lists also include
-    other device identifiers, such as Android's app set ID, and the SDK may
-    still send those.</p>
+    <p>The app limits what the SDK may use. Ads are not personalised.
+    Because the app never asks to track you, iPhone gives neither the app nor
+    Google your advertising identifier. On Android, the app removes
+    the advertising-ID permissions the SDK would otherwise add, so Google Play
+    services do not give your advertising ID out either. Google's lists also
+    include other device identifiers, such as Android's app set ID, and the
+    SDK may still send those.</p>
     <p>The app does not ask for an ad until you have finished a first stage.
     Once it knows you own Remove ads, it asks for none for as long as you
     own it.</p>
